@@ -1,0 +1,3 @@
+Discover reliable [**Albuquerque carpet cleaners**](https://www.dirtdoctorcarpetcleaning.com/) at Dirt Doctor. We specialize in professional carpet cleaning, delivering exceptional results. Our skilled team employs advanced methods to remove stains and restore your carpets, ensuring a fresh and inviting living space.
+
+[![](http://www.dirtdoctorcarpetcleaning.com/wp-content/themes/dirtdoctorcarpetcleaning/images/service-img3.jpg)](https://www.dirtdoctorcarpetcleaning.com/)
