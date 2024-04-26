@@ -1,13 +1,13 @@
 ***Summary: Like most homeowners, you are likely to choose carpet cleaning services improperly and commit at least one of these common mistakes. Now that you know some typical mistakes individuals make when selecting carpet cleaning services, you are ready to begin your investigation.***
 
-![service-img1](https://hackmd.io/_uploads/SJadLtkbR.jpg)
+![](https://www.dirtdoctorcarpetcleaning.com/wp-content/uploads/2024/04/carpet-care.jpg)
 
 
 Hold up! Before you call that carpet cleaner! 
 
 If you're like most homeowners, you are likely to select carpet cleaning services incorrectly and make at least one of these typical blunders. 
 
-What are some of the most typical errors made? Thank you for asking. Below are some of the typical errors you make while choosing [**carpet cleaning in Albuquerque**](https://www.dirtdoctorcarpetcleaning.com/). 
+What are some of the most typical errors made? Thank you for asking. Below are some of the typical errors you make while choosing [**carpet cleaning in Albuquerque**](https://www.dirtdoctorcarpetcleaning.com/albuquerque-carpet-cleaning-services/). 
 
 **Excessive Focus on the Cheapest Price** 
 
@@ -19,7 +19,7 @@ Occasionally, carpet cleaning companies attempt to outdo one another by investin
 
 **Not Receiving Advice from Contemporaries and Friends** 
 
-The value of recommendations should be noticed. When you visit a friend's house or a company, be mindful of the carpets. If you like what you see, seek out the name of the carpet service provider. Inquire if they are happy with the service. Question the professional carpet cleaning in Albuquerque, NM, about the name of the person who does the cleaning. This is a crucial point. If you choose the incorrect operator, you may end up with the correct firm and equipment. 
+The value of recommendations should be noticed. When you visit a friend's house or a company, be mindful of the carpets. If you like what you see, seek out the name of the carpet service provider. Inquire if they are happy with the service. Question the [**professional carpet cleaning in Albuquerque, NM**](https://www.dirtdoctorcarpetcleaning.com/albuquerque-carpet-cleaning-services/), about the name of the person who does the cleaning. This is a crucial point. If you choose the incorrect operator, you may end up with the correct firm and equipment. 
 
 **Not Conducting Research Online** 
 
