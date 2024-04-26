@@ -19,7 +19,7 @@ Occasionally, carpet cleaning companies attempt to outdo one another by investin
 
 **Not Receiving Advice from Contemporaries and Friends** 
 
-The value of recommendations should be noticed. When you visit a friend's house or a company, be mindful of the carpets. If you like what you see, seek out the name of the carpet service provider. Inquire if they are happy with the service. Question the [**professional carpet cleaning in Albuquerque, NM**](https://www.dirtdoctorcarpetcleaning.com/albuquerque-carpet-cleaning-services/), about the name of the person who does the cleaning. This is a crucial point. If you choose the incorrect operator, you may end up with the correct firm and equipment. 
+The value of recommendations should be noticed. When you visit a friend's house or a company, be mindful of the carpets. If you like what you see, seek out the name of the carpet service provider. Inquire if they are happy with the service. Question the professional [**carpet cleaning in Albuquerque, NM**](https://www.dirtdoctorcarpetcleaning.com/), about the name of the person who does the cleaning. This is a crucial point. If you choose the incorrect operator, you may end up with the correct firm and equipment. 
 
 **Not Conducting Research Online** 
 
